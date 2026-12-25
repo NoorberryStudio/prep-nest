@@ -1,0 +1,24 @@
+{
+  "name": "Prep Nest – Family Meal Prep Planner",
+  "short_name": "Prep Nest",
+  "description": "Plan the week, get an automatic grocery list, cook from 41 family recipes and prep once for the whole week.",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF6EE",
+  "theme_color": "#5E8C61",
+  "lang": "en",
+  "categories": ["food", "lifestyle", "productivity"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "screens/home.png", "sizes": "780x1560", "type": "image/png", "form_factor": "narrow", "label": "Plan your week"},
+    {"src": "screens/recipes.png", "sizes": "780x1560", "type": "image/png", "form_factor": "narrow", "label": "41 family recipes"},
+    {"src": "screens/shop.png", "sizes": "780x1560", "type": "image/png", "form_factor": "narrow", "label": "Automatic grocery list"}
+  ]
+}
